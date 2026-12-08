@@ -1,0 +1,10 @@
+.DS_Store
+*.o
+*.res
+*.cbp4.gz
+*.pdf
+*.pptx
+*.zip
+/bpc6421/
+/Final_Submission/
+/predictor
